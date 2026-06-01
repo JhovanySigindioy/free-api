@@ -1,0 +1,13 @@
+php artisan make:controller Api\UserController --api
+php artisan make:controller Api\UserRoleController --api
+php artisan make:controller Api\PaymentStatusController --api
+php artisan make:controller Api\CompanyController --api
+php artisan make:controller Api\OfficeController --api
+php artisan make:controller Api\EpsController --api
+php artisan make:controller Api\ArlController --api
+php artisan make:controller Api\CcfController --api
+php artisan make:controller Api\PensionFundController --api
+php artisan make:controller Api\ClientController --api
+php artisan make:controller Api\ClientPhoneController --api
+php artisan make:controller Api\MonthlyAffiliationController --api
+php artisan make:controller Api\ClientsUnsubscriptionController --api
